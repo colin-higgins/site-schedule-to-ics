@@ -1,0 +1,2075 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//anchorage-chess//EN
+X-WR-CALNAME:Anchorage Chess Clubs
+BEGIN:VEVENT
+UID:anchorage-chess-club-20261208@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261209T010000Z
+DTEND:20261209T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20261208@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261209T030000Z
+DTEND:20261209T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20261210@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261211T020000Z
+DTEND:20261211T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20261210@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261211T030000Z
+DTEND:20261211T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20261211@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20261212@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261212T203000Z
+DTEND:20261213T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20261212@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20261213@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261213T210000Z
+DTEND:20261214T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20261215@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261216T010000Z
+DTEND:20261216T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20261215@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261216T030000Z
+DTEND:20261216T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20261217@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261218T020000Z
+DTEND:20261218T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20261217@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261218T030000Z
+DTEND:20261218T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20261218@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261219T030000Z
+DTEND:20261219T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20261219@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261219T203000Z
+DTEND:20261220T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20261219@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20261220@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261220T210000Z
+DTEND:20261221T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20261222@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261223T010000Z
+DTEND:20261223T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20261222@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261223T030000Z
+DTEND:20261223T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20261224@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261225T020000Z
+DTEND:20261225T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20261224@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261225T030000Z
+DTEND:20261225T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20261225@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261226T030000Z
+DTEND:20261226T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20261226@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261226T203000Z
+DTEND:20261227T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20261226@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20261227@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261227T210000Z
+DTEND:20261228T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20261229@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261230T010000Z
+DTEND:20261230T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20261229@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20261230T030000Z
+DTEND:20261230T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20261231@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20261231@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270101@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270102T030000Z
+DTEND:20270102T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270102@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270102T203000Z
+DTEND:20270103T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270102@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270103@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270103T210000Z
+DTEND:20270104T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270105@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270105@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270106T030000Z
+DTEND:20270106T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270107@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270107@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270108T030000Z
+DTEND:20270108T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270108@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270109T030000Z
+DTEND:20270109T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270109@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270109T203000Z
+DTEND:20270110T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270109@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270110@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270110T210000Z
+DTEND:20270111T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270112@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270112@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270113T030000Z
+DTEND:20270113T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270114@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270115T020000Z
+DTEND:20270115T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270114@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270115T030000Z
+DTEND:20270115T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270115@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270116T030000Z
+DTEND:20270116T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270116@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270116T203000Z
+DTEND:20270117T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270116@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270117@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270117T210000Z
+DTEND:20270118T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270119@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270119@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270120T030000Z
+DTEND:20270120T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270121@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270121@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270122T030000Z
+DTEND:20270122T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270122@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270123T030000Z
+DTEND:20270123T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270123@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270123T203000Z
+DTEND:20270124T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270123@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270124@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270124T210000Z
+DTEND:20270125T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270126@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270126@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270127T030000Z
+DTEND:20270127T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270128@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270129T020000Z
+DTEND:20270129T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270128@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270129T030000Z
+DTEND:20270129T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270129@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270130T030000Z
+DTEND:20270130T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270130@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270130T203000Z
+DTEND:20270131T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270130@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270131T000000Z
+DTEND:20270131T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270131@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270131T210000Z
+DTEND:20270201T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270202@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270203T010000Z
+DTEND:20270203T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270202@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270203T030000Z
+DTEND:20270203T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270204@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270205T020000Z
+DTEND:20270205T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270204@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270205T030000Z
+DTEND:20270205T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270205@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270206T030000Z
+DTEND:20270206T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270206@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270206T203000Z
+DTEND:20270207T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270206@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270207@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270207T210000Z
+DTEND:20270208T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270209@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270210T010000Z
+DTEND:20270210T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270209@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270210T030000Z
+DTEND:20270210T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270211@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270212T020000Z
+DTEND:20270212T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270211@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270212T030000Z
+DTEND:20270212T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270212@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270213T030000Z
+DTEND:20270213T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270213@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270213T203000Z
+DTEND:20270214T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270213@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270214@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270214T210000Z
+DTEND:20270215T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270216@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270217T010000Z
+DTEND:20270217T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270216@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270217T030000Z
+DTEND:20270217T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270218@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270219T020000Z
+DTEND:20270219T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270218@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270219T030000Z
+DTEND:20270219T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270219@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270220T030000Z
+DTEND:20270220T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270220@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270220T203000Z
+DTEND:20270221T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270220@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270221@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270221T210000Z
+DTEND:20270222T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270223@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270224T010000Z
+DTEND:20270224T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270223@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270224T030000Z
+DTEND:20270224T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270225@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270226T020000Z
+DTEND:20270226T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270225@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270226T030000Z
+DTEND:20270226T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270226@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270227T030000Z
+DTEND:20270227T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270227@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270227T203000Z
+DTEND:20270228T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270227@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270228T000000Z
+DTEND:20270228T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270228@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270228T210000Z
+DTEND:20270301T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270302@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270303T010000Z
+DTEND:20270303T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270302@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270303T030000Z
+DTEND:20270303T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270304@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270305T020000Z
+DTEND:20270305T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270304@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270305T030000Z
+DTEND:20270305T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270305@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270306T030000Z
+DTEND:20270306T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270306@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270306T203000Z
+DTEND:20270307T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270306@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270307T000000Z
+DTEND:20270307T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270307@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270307T210000Z
+DTEND:20270308T000000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270309@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270310T010000Z
+DTEND:20270310T030000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270309@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270310T030000Z
+DTEND:20270310T060000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270311@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270312T020000Z
+DTEND:20270312T040000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270311@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270312T030000Z
+DTEND:20270312T050000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270312@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270313T030000Z
+DTEND:20270313T050000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270313@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270313T203000Z
+DTEND:20270314T013000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270313@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270314@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270314T200000Z
+DTEND:20270314T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270316@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270317T000000Z
+DTEND:20270317T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270316@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270317T020000Z
+DTEND:20270317T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270318@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270319T010000Z
+DTEND:20270319T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270318@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270319T020000Z
+DTEND:20270319T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270319@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270320T020000Z
+DTEND:20270320T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270320@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270320T193000Z
+DTEND:20270321T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270320@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270321@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270321T200000Z
+DTEND:20270321T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270323@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270324T000000Z
+DTEND:20270324T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270323@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270324T020000Z
+DTEND:20270324T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270325@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270326T010000Z
+DTEND:20270326T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270325@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270326T020000Z
+DTEND:20270326T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270326@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270327T020000Z
+DTEND:20270327T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270327@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270327T193000Z
+DTEND:20270328T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270327@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270328@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270328T200000Z
+DTEND:20270328T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270330@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270331T000000Z
+DTEND:20270331T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270330@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270331T020000Z
+DTEND:20270331T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270401@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270402T010000Z
+DTEND:20270402T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270401@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270402T020000Z
+DTEND:20270402T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270402@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270403T020000Z
+DTEND:20270403T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270403@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270403T193000Z
+DTEND:20270404T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270403@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270404@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270404T200000Z
+DTEND:20270404T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270406@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270407T000000Z
+DTEND:20270407T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270406@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270407T020000Z
+DTEND:20270407T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270408@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270409T010000Z
+DTEND:20270409T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270408@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270409T020000Z
+DTEND:20270409T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270409@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270410T020000Z
+DTEND:20270410T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270410@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270410T193000Z
+DTEND:20270411T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270410@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270411@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270411T200000Z
+DTEND:20270411T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270413@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270414T000000Z
+DTEND:20270414T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270413@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270414T020000Z
+DTEND:20270414T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270415@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270416T010000Z
+DTEND:20270416T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270415@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270416T020000Z
+DTEND:20270416T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270416@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270417T020000Z
+DTEND:20270417T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270417@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270417T193000Z
+DTEND:20270418T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270417@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270418@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270418T200000Z
+DTEND:20270418T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270420@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270421T000000Z
+DTEND:20270421T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270420@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270421T020000Z
+DTEND:20270421T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270422@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270423T010000Z
+DTEND:20270423T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270422@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270423T020000Z
+DTEND:20270423T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270423@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270424T020000Z
+DTEND:20270424T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270424@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270424T193000Z
+DTEND:20270425T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270424@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270424T230000Z
+DTEND:20270425T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270425@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270425T200000Z
+DTEND:20270425T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270427@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270428T000000Z
+DTEND:20270428T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270427@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270428T020000Z
+DTEND:20270428T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270429@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270430T010000Z
+DTEND:20270430T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270429@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270430T020000Z
+DTEND:20270430T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270430@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270501T020000Z
+DTEND:20270501T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270501@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270501T193000Z
+DTEND:20270502T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270501@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270501T230000Z
+DTEND:20270502T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270502@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270502T200000Z
+DTEND:20270502T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270504@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270505T000000Z
+DTEND:20270505T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270504@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270505T020000Z
+DTEND:20270505T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270506@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270507T010000Z
+DTEND:20270507T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270506@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270507T020000Z
+DTEND:20270507T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270507@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270508T020000Z
+DTEND:20270508T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270508@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270508T193000Z
+DTEND:20270509T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270508@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270508T230000Z
+DTEND:20270509T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270509@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270509T200000Z
+DTEND:20270509T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270511@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270512T000000Z
+DTEND:20270512T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270511@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270512T020000Z
+DTEND:20270512T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270513@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270514T010000Z
+DTEND:20270514T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270513@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270514T020000Z
+DTEND:20270514T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270514@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270515T020000Z
+DTEND:20270515T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270515@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270515T193000Z
+DTEND:20270516T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270515@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270515T230000Z
+DTEND:20270516T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270516@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270516T200000Z
+DTEND:20270516T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270518@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270519T000000Z
+DTEND:20270519T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270518@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270519T020000Z
+DTEND:20270519T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270520@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270521T010000Z
+DTEND:20270521T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270520@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270521T020000Z
+DTEND:20270521T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270521@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270522T020000Z
+DTEND:20270522T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270522@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270522T193000Z
+DTEND:20270523T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270522@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270522T230000Z
+DTEND:20270523T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270523@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270523T200000Z
+DTEND:20270523T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270525@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270526T000000Z
+DTEND:20270526T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270525@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270526T020000Z
+DTEND:20270526T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270527@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270528T010000Z
+DTEND:20270528T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270527@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270528T020000Z
+DTEND:20270528T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270528@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270529T020000Z
+DTEND:20270529T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-knights-chess-club-20270529@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270529T193000Z
+DTEND:20270530T003000Z
+SUMMARY:Northern Knights Chess Club
+LOCATION:YMCA Lake Otis (5353 Lake Otis Pkwy)
+DESCRIPTION:All ages\, sets and clocks are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270529@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270529T230000Z
+DTEND:20270530T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270530@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270530T200000Z
+DTEND:20270530T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-club-20270601@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270602T000000Z
+DTEND:20270602T020000Z
+SUMMARY:Anchorage Chess Club
+LOCATION:Roundabout Books (1101 E 76th Ave)
+DESCRIPTION:Ages 5-18\, but all ages welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-chess-meetup-20270601@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270602T020000Z
+DTEND:20270602T050000Z
+SUMMARY:Anchorage Chess Meetup
+LOCATION:Barnes & Noble Cafe (200 E Northern Lights Blvd)
+DESCRIPTION:All ages. BYOB (Board)
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:community-chess-at-title-wave-books-20270603@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270604T010000Z
+DTEND:20270604T030000Z
+SUMMARY:Community Chess at Title Wave Books
+LOCATION:Title Wave Books (1360 W Northern Lights Blvd)
+DESCRIPTION:All ages welcome\; please bring your own chess sets/materials
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-club-of-uaa-20270603@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270604T020000Z
+DTEND:20270604T040000Z
+SUMMARY:Chess Club of UAA
+LOCATION:the Kaladi Brothers Campus Cafe (Social Sciences Bldg- 3150 Alumni Dr)
+DESCRIPTION:Some sets provided. Must pay parking fee at campus garages
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:borealis-rook-rollers-20270604@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270605T020000Z
+DTEND:20270605T040000Z
+SUMMARY:Borealis Rook Rollers
+LOCATION:Wildwood Bible Church (16832 Hanson Dr. Eagle River)
+DESCRIPTION:All ages and skill levels welcome. Sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:wunder-blunder-chess-club-20270605@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270605T200000Z
+DTEND:20270605T230000Z
+SUMMARY:Wunder Blunder Chess Club
+LOCATION:Indigo Tea Lounge (530 E Benson Blvd\, Suite #8)
+DESCRIPTION:All ages and skill levels. BRING YOUR OWN BOARD!
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+BEGIN:VEVENT
+UID:spenard-rec-center-chess-club-20270605@anchorage-chess
+DTSTAMP:20261208T204141Z
+DTSTART:20270605T230000Z
+DTEND:20270606T010000Z
+SUMMARY:Spenard Rec Center Chess Club
+LOCATION:Spenard Recreation Center (2020 W 48th Ave)
+DESCRIPTION:Ages 6+\, sets are provided
+URL:https://www.alaskachessfederation.org/clubs/anchorage
+END:VEVENT
+END:VCALENDAR
